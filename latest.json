@@ -1,0 +1,51 @@
+{
+ "version": "1.36.0",
+ "notes": "1.36: every paper auto trader trade now shows in the Kalshi journal (PAPER · AUTO tag and its own filter), the auto trader's record syncs between Mac and phone, and a trade you sell early counts in Today's profit right away.",
+ "published": "2026-12-17T15:12:21.948Z",
+ "files": {
+  "arm64": {
+   "name": "HRCharts-mac-arm64.zip",
+   "sha256": "a51515170d2238dae9aa40fa1a57e5aa1efc1c4b87c331c33e2355d90ba70475",
+   "size": 122311749,
+   "parts": [
+    {
+     "path": "arm64/part-00",
+     "sha256": "90cd37c4ffe7708e304d5b7e690759fde294a08bcc3e28c02fe7b97828e8a3a9",
+     "size": 47185920
+    },
+    {
+     "path": "arm64/part-01",
+     "sha256": "10f11e5c4b5816b5b441dc2a296199b8e92eb097a17b27a33818b8b7c0785e87",
+     "size": 47185920
+    },
+    {
+     "path": "arm64/part-02",
+     "sha256": "00be37875c7c4ae5f86c73c04941b7514b49f77b05a3510714000e12fb584426",
+     "size": 27939909
+    }
+   ]
+  },
+  "x64": {
+   "name": "HRCharts-mac-x64.zip",
+   "sha256": "297e0eeab4efbad87cba19ce0206436b801c38e20f745463694b7224f6de1159",
+   "size": 128282560,
+   "parts": [
+    {
+     "path": "x64/part-00",
+     "sha256": "5a7dd781ceab05bf70820d9c4a05844363f1756ee9947fb098a1efd6cf8f4c70",
+     "size": 47185920
+    },
+    {
+     "path": "x64/part-01",
+     "sha256": "2c67302bb2402e2ffbf755c11578573dcc927cbff3b75c1b5175f5020d4d5c2c",
+     "size": 47185920
+    },
+    {
+     "path": "x64/part-02",
+     "sha256": "6cdf2c6a636da40e53dc7854cda3a34e5c055f1d19416532ab1c29985aff99d9",
+     "size": 33910720
+    }
+   ]
+  }
+ }
+}
