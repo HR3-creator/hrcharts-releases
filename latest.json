@@ -1,0 +1,51 @@
+{
+ "version": "1.51.0",
+ "notes": "Day trading: the 15-minute chart loads its full history again, and there are new 30-minute and 1-day charts. If a firewall or your internet blocks prices, the app now opens normally, says so and reconnects by itself, and an open paper trade catches up on what it missed. A stop-loss sale that gets no answer is tried again. New Protect profit choice for the paper auto trader (off unless you turn it on). Your trades are not changed.",
+ "published": "2026-12-24T23:09:45.019Z",
+ "files": {
+  "arm64": {
+   "name": "HRCharts-mac-arm64.zip",
+   "sha256": "3ec04c7d3d685c6b936320bb7607eb91ffb4a341ad6c87b8aa21869cc4ab5a07",
+   "size": 122513378,
+   "parts": [
+    {
+     "path": "arm64/part-00",
+     "sha256": "dce668c9961f9db5f5d70e457d24d9af86db110d3233aa33ce4afe69f95556cf",
+     "size": 47185920
+    },
+    {
+     "path": "arm64/part-01",
+     "sha256": "f65c088e571a531757b3d6ec375c0a4a1dd502cc661a1a20fa882e60d7c7b9b6",
+     "size": 47185920
+    },
+    {
+     "path": "arm64/part-02",
+     "sha256": "0d0b03c233cd28fd0111ff387579bcdfd4986db8c4f8ad2f50c2988361a6eba6",
+     "size": 28141538
+    }
+   ]
+  },
+  "x64": {
+   "name": "HRCharts-mac-x64.zip",
+   "sha256": "8c0b7f8c5fb3c7f080a2b8116fc2ea11860c041eaab63b0ba5570aaff2f3ccfb",
+   "size": 128484183,
+   "parts": [
+    {
+     "path": "x64/part-00",
+     "sha256": "b9918b496c9b88aa7a6f5ff85016cd88fb111e0c264cdace7d7333d82dfe994a",
+     "size": 47185920
+    },
+    {
+     "path": "x64/part-01",
+     "sha256": "e324b24d22ffce4d572147bcf2558e6e2d46499a0614efed20851f4ade08bf16",
+     "size": 47185920
+    },
+    {
+     "path": "x64/part-02",
+     "sha256": "ac968c7c0fce0ec80e321c01b54eaa0f1707b1735f2b695046a3111cd51f9ee8",
+     "size": 34112343
+    }
+   ]
+  }
+ }
+}
