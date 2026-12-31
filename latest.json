@@ -1,0 +1,51 @@
+{
+ "version": "1.59.0",
+ "notes": "Trading comes first on the day-trading desk: what you have left to lose today sits at the top, and the 30-session checklist is gone. ORB and pullback entries now wait for a follow-through close, in the auto trader and in the written plan. The auto trader questions its own rules every night in the Lab and tells you what it finds. Everything stays on paper, and your trades are kept as they were.",
+ "published": "2026-12-31T21:46:17.647Z",
+ "files": {
+  "arm64": {
+   "name": "HRCharts-mac-arm64.zip",
+   "sha256": "745fd08e80586b2130c6c5775554b825692d7e7dec822166c3f393e8fffa36c9",
+   "size": 122697892,
+   "parts": [
+    {
+     "path": "arm64/part-00",
+     "sha256": "2dd0d6f6b1e50c5b6e3de44156d8cf0a14837b667a9084c0e824c848bfe490d4",
+     "size": 47185920
+    },
+    {
+     "path": "arm64/part-01",
+     "sha256": "536fcd73c8d6d8887c1f8882af616e3d6eece1e0e8e6245917724e9cc109d506",
+     "size": 47185920
+    },
+    {
+     "path": "arm64/part-02",
+     "sha256": "922c415903966dc7e40fe28055919a89682377f41d716332f152a389368c0a67",
+     "size": 28326052
+    }
+   ]
+  },
+  "x64": {
+   "name": "HRCharts-mac-x64.zip",
+   "sha256": "19e12aeb355162ccb4748adbab19bbb5640a5534ae16edfb4216cc93a85dc474",
+   "size": 128668686,
+   "parts": [
+    {
+     "path": "x64/part-00",
+     "sha256": "9d35e5f6818c10e90bc74652b5d50bc7b4f82f461249f41bd291c6de18d25bf1",
+     "size": 47185920
+    },
+    {
+     "path": "x64/part-01",
+     "sha256": "836ffe6303ebbf2a908e7770fe962d6be5bd2d4a2d08e025e904b904a9cab043",
+     "size": 47185920
+    },
+    {
+     "path": "x64/part-02",
+     "sha256": "efa9c71ec3f33838f509f9a7db21b413ef244ffc172afa2316e723b78a8cdaef",
+     "size": 34296846
+    }
+   ]
+  }
+ }
+}
